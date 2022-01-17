@@ -27,21 +27,23 @@ This function calculates the significant duration of the rotated combination of 
 
 ## CAV related functions
 
-#### ```AI_cal()```
+#### ```CAV_cal()```
 This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
 
-#### ```AI_times()```
+#### ```CAVsd_cal()```
 This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
 
 
 ## FAS related functions
 
-#### ```AI_cal()```
+#### ```FAS_cal()```
 This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
 
-#### ```AI_times()```
+#### ```EAS_cal()```
 This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
 
+#### ```ko_smooth()```
+This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
 
 
 
