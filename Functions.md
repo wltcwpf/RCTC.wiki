@@ -48,7 +48,7 @@ This function implements Konno and Ohmachi (1998) smoothing method to smooth FAS
 
 ### Previous: [Home](https://github.com/wltcwpf/RCTC/wiki)
 
-### Next: [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions)
+### Next: [Runing in Python](https://github.com/wltcwpf/RCTC/wiki/Running-in-Python)
 
 
 
