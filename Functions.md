@@ -22,10 +22,25 @@ This function returns the calculated AI values. (Use ```?AI_cal``` command in R 
 This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
 
 #### ```RotD_cal_SigDur()```
-This function calculates the rotated combination of the two input horizontal acceleration time series data for PSA. Users can specify an array of oscillator periods of interest, a damping ratio, and the percentile of the rotated combinations (e.g., 50 for RotD50). This function also calls internal functions ```Interpft()``` (which implements Sinc Interpolation algorithm) and ```subset_select()``` for interpolation and sub-selection, respectively. Users do not need to make any changes to these input arguments because the defaults are our recommended. Please check out our [PEER report](https://peer.berkeley.edu/sites/default/files/2017_09_stewart_9.10.18.pdf) for more discussions on these for your interest. (Use ```?RotD_cal_PSA``` command in R to check out the detailed function help page). 
+This function calculates the significant duration of the rotated combination of the two input horizontal acceleration time series data in the same manner as RotD for PSA. The paired start and end of normalized AI values for the interest SigDur can be specified. The percentile of the rotated combinations (e.g., 50 for RotD50) can also be specified. (Use ```?RotD_cal_SigDur``` command in R to check out the detailed function help page). 
 
 
+## CAV related functions
 
+#### ```AI_cal()```
+This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
+
+#### ```AI_times()```
+This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
+
+
+## FAS related functions
+
+#### ```AI_cal()```
+This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
+
+#### ```AI_times()```
+This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
 
 
 
