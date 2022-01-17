@@ -30,7 +30,7 @@ print(base._libPaths())
 ```
 
 3) Find the R package from the listed paths in step 2) and copy the whole folder into the path in step 1) as it is shown in the following figure. 
-![Copying R packages into Python R-package folder](https://github.com/wltcwpf/Images/blob/main/RCTC/pkg_transfer.png)
+![Copying R packages into Python R-package folder](https://github.com/wltcwpf/Images/blob/main/RCTC/pkg_transfer1.png)
 
 
 
