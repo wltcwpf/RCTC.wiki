@@ -5,5 +5,9 @@ This section talks about a few useful utility functions.
 #### ```PS_cal_cpp()```
 This function calculates actual spectral acceleration, PSA, and spectral displacement for a given acceleration time series at the specified oscillator period and damping ratio. (Use ```?PS_cal_cpp``` command in R to check out the detailed function help page). 
 
+#### ```RotD_cal_PSA()```
+This function calculates the rotated combination of the two input horizontal acceleration time series data for PSA. Users can specify an array of oscillator periods of interest, a damping ratio, and the percentile of the rotated combinations (e.g., 50 for RotD50). This function also calls internal functions ```Interpft()``` (which implements Sinc Interpolation algorithm) and ```subset_select()``` for interpolation and sub-selection, respectively. Users do not need to make any changes to these input arguments because the defaults are our recommended. Please check out our [PEER report](https://peer.berkeley.edu/sites/default/files/2017_09_stewart_9.10.18.pdf) for more discussions on these for your interest. (Use ```?RotD_cal_PSA``` command in R to check out the detailed function help page). 
+
+
 
 
