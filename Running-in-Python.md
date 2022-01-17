@@ -15,6 +15,26 @@ In using conda, you can run the following command to install the module:
 ## Use R in Python
 Once the R package and ```rpy2``` module are installed, you can work with R in Python. One example is presented here to illustrate the usage. 
 
+#### Copy R packages into Python R-package folder
+Sometimes Python cannot automatically connect with R and copy all useful packages into the Python R-package folder, so the error "there is no package called 'xx'" will pop up in Python when importing some R packages. To solve the issue, users can manually copy the R packages into Python folder as follows:
+
+1) Check your ```rpy2``` library location (in Python): 
+```python 
+base = importr('base')
+print(base._libPaths())
+```
+
+2) Check your R library location (in R): 
+```r
+.libPaths()
+```
+
+3) Find the R package from the directory 
+
+ the e library installed in your version of r to the folder used by rpy2.
+
+
+
 #### Import packages through ```rpy2```
 ```python
 from rpy2.robjects.packages import importr
