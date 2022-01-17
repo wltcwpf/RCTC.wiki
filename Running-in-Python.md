@@ -15,11 +15,6 @@ In using conda, you can run the following command to install the module:
 ## Using R in Python
 Once the R package and ```rpy2``` module are installed, you can work with R in Python. One example is presented here to illustrate the usage. 
 
-
-
-To learn more about ```rpy2```, please check out its official [documentation](https://rpy2.github.io/doc/v3.3.x/html/index.html). 
-
-
 #### Import packages through ```rpy2```
 ```python
 from rpy2.robjects.packages import importr
@@ -28,6 +23,9 @@ RCTC= importr("RCTC")
 ```
 
 #### 
+
+
+To learn more about ```rpy2```, please check out its [official documentation](https://rpy2.github.io/doc/v3.3.x/html/index.html). 
 
 
 
