@@ -28,22 +28,22 @@ This function calculates the significant duration of the rotated combination of 
 ## CAV related functions
 
 #### ```CAV_cal()```
-This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
+This function returns the calculated CAV values. (giUse ```?CAV_cal``` command in R to check out the detailed function help page). 
 
 #### ```CAVsd_cal()```
-This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
+This function computes the standardized CAV that is standardized by a user-specified threshold. The standardization is conducted by excluding the 1-second time intervals whose PGA (Peak Ground Acceleration) is less than the specified threshold from the cumulative calculation. (Use ```?CAVsd_cal``` command in R to check out the detailed function help page). 
 
 
 ## FAS related functions
 
 #### ```FAS_cal()```
-This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
+This function conducts Fast Fourier Transform (FFT) and returns the calculated Fourier transformed coefficients, Fourier Amplitude Spectra (FAS), the associated frequency, and smoothed FAS if the argument ```smooth_flat = TRUE``` is set. This function utilizes Konno and Ohmachi (1998) smoothing method. Users can specify a different value from the default ```smooth_bandwidth = 20``` to different smoothing intensity. The argument ```unitarty_normalization``` is used to determine whether a 1/sqrt(N) normalization factor is applied in FFT. (Use ```?FAS_cal``` command in R to check out the detailed function help page). 
 
 #### ```EAS_cal()```
-This function computes time for SigDurs based on AI results. Users can specify an array of normalized AI values (e.g., 0.05, 0.95, etc.). The default is an array of values from 0.05 to 0.95 with a 0.05 increment. (Use ```?AI_times``` command in R to check out the detailed function help page). 
+This function computes effective FAS of two horizontal acceleration time series. The normalization and smoothing operations are also applicable in the same manner as ```FAS_cal()``` function. (Use ```?EAS_cal``` command in R to check out the detailed function help page). 
 
-#### ```ko_smooth()```
-This function returns the calculated AI values. (Use ```?AI_cal``` command in R to check out the detailed function help page). 
+#### ```KO_smooth()```
+This function implements Konno and Ohmachi (1998) smoothing method to smooth FAS for a given smoothing bandwidth. (Use ```?KO_smooth``` command in R to check out the detailed function help page). 
 
 
 
