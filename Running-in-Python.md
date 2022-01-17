@@ -72,7 +72,7 @@ To learn more about ```rpy2```, please check out its [official documentation](ht
 
 
 
-### Previous: [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions) 
+### Before: [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions) 
 
 ### Home: [Home](https://github.com/wltcwpf/RCTC/wiki)
 
