@@ -46,4 +46,9 @@ This function computes effective FAS of two horizontal acceleration time series.
 This function implements Konno and Ohmachi (1998) smoothing method to smooth FAS for a given smoothing bandwidth. (Use ```?KO_smooth``` command in R to check out the detailed function help page). 
 
 
+### Previous: [Home](https://github.com/wltcwpf/RCTC/wiki)
+
+### Next: [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions)
+
+
 
