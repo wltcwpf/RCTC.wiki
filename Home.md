@@ -4,5 +4,3 @@ _**RCTC**_ is an R package that was initially designed for the Rotated Combinati
 
 ### Overview
 * [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions)
-
-### Next: [Input files](https://github.com/wltcwpf/RCTC/wiki/Input-files)
