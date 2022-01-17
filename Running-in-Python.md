@@ -38,11 +38,32 @@ print(base._libPaths())
 #### Import packages through ```rpy2```
 ```python
 from rpy2.robjects.packages import importr
-# imports the RCTC module for R.
+import rpy2.robjects as robjects
+# import the RCTC module for R.
 RCTC = importr("RCTC")
 ```
 
-#### 
+#### Convert R functions to be callable in Python
+```python 
+# convert RotD_cal_PSA function to be callable in Python and rename it as rRotD_cal_PSA
+rRotD_cal_PSA = robjects.r['RotD_cal_PSA']
+# load the attached example datasets h1 and h2 from the RCTC package
+rh1 = robjects.r['h1']
+rh2 = robjects.r['h2']
+```
+
+#### Call functions 
+```python 
+# run rRotD_cal_PSA function. Note the input data should be robjects objects
+rRes = rRotD_cal_PSA(data1=rh1[4], data2=rh2[4], dt=rh1[3])
+# convert R returned results into Python dictionary
+Res = dict(zip(rRes.names, map(list,list(rRes))))
+# print the results 
+print(Res['period'])
+print(Res['PSA_h1'])
+print(Res['PSA_h2'])
+print(Res['PSA_RotDxx'])
+```
 
 
 To learn more about ```rpy2```, please check out its [official documentation](https://rpy2.github.io/doc/v3.3.x/html/index.html). 
