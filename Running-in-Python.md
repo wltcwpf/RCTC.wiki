@@ -15,12 +15,11 @@ Once the R package and ```rpy2``` module are installed, you can work with R in P
 #### Import packages through ```rpy2```
 ```python
 from rpy2.robjects.packages import importr
-# imports the base module for R.
-base = importr("base")
- 
-# imports the utils package for R.
-utils = importr("utils")
+# imports the RCTC module for R.
+RCTC= importr("RCTC")
 ```
+
+#### 
 
 
 
