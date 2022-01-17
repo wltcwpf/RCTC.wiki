@@ -19,7 +19,7 @@ Once the R package and ```rpy2``` module are installed, you can work with R in P
 ```python
 from rpy2.robjects.packages import importr
 # imports the RCTC module for R.
-RCTC= importr("RCTC")
+RCTC = importr("RCTC")
 ```
 
 #### 
