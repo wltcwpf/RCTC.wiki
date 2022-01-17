@@ -9,3 +9,6 @@ _**RCTC**_ is an R package that was initially designed for the Rotated Combinati
 * [Running in Python](https://github.com/wltcwpf/RCTC/wiki/Running-in-Python)
 
 
+### Next: [Functions](https://github.com/wltcwpf/RCTC/wiki/Functions)
+
+
