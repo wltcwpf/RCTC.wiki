@@ -53,8 +53,10 @@ rh2 = robjects.r['h2']
 ```
 
 #### Call functions 
+Users need to convert Python variables into robjects variables to run converted R functions in Python by ```robjects.r['x']``` (where ```x``` is a Python variable). 
+
 ```python 
-# run rRotD_cal_PSA function. Note the input data should be robjects objects
+# run rRotD_cal_PSA function
 rRes = rRotD_cal_PSA(data1=rh1[4], data2=rh2[4], dt=rh1[3])
 # convert R returned results into Python dictionary
 Res = dict(zip(rRes.names, map(list,list(rRes))))
