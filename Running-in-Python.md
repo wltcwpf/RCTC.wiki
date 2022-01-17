@@ -12,7 +12,7 @@ In using conda, you can run the following command to install the module:
 
 ```conda install -c r rpy2```
 
-## Using R in Python
+## Use R in Python
 Once the R package and ```rpy2``` module are installed, you can work with R in Python. One example is presented here to illustrate the usage. 
 
 #### Import packages through ```rpy2```
