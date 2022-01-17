@@ -1,7 +1,4 @@
-This section will talk about the main function and a few useful utility functions. 
+This section will talk about a few useful utility functions. 
 
+#### PSA related functions
 
-
-
-### Before: [Input files](https://github.com/wltcwpf/RCTC/wiki/Input-files)
-### Next: [Usage](https://github.com/wltcwpf/RCTC/wiki/Usage)
