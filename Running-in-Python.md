@@ -8,7 +8,7 @@ If using pip, you can run the following command to install the module:
 
 ```pip install ryp2```
 
-In using conda, you can run the following command to install the module:
+If using conda, you can run the following command to install the module:
 
 ```conda install -c r rpy2```
 
@@ -20,6 +20,7 @@ Sometimes Python cannot automatically connect with R and copy all useful package
 
 1) Check your ```rpy2``` library location (in Python): 
 ```python 
+from rpy2.robjects.packages import importr
 base = importr('base')
 print(base._libPaths())
 ```
