@@ -37,7 +37,7 @@ This function computes the standardized CAV that is standardized by a user-speci
 ## FAS related functions
 
 #### ```FAS_cal()```
-This function conducts Fast Fourier Transform (FFT) and returns the calculated Fourier transformed coefficients, Fourier Amplitude Spectra (FAS), the associated frequency, and smoothed FAS if the argument ```smooth_flat = TRUE``` is set. This function utilizes Konno and Ohmachi (1998) smoothing method. Users can specify a different value from the default ```smooth_bandwidth = 20``` to different smoothing intensity. The argument ```unitarty_normalization``` is used to determine whether a 1/sqrt(N) normalization factor is applied in FFT. (Use ```?FAS_cal``` command in R to check out the detailed function help page). 
+This function conducts Fast Fourier Transform (FFT) and returns the calculated Fourier transformed coefficients, Fourier Amplitude Spectra (FAS), the associated frequency, and smoothed FAS if the argument ```smooth_flag = TRUE``` is set. This function utilizes Konno and Ohmachi (1998) smoothing method. Users can specify a different value from the default ```smooth_bandwidth = 20``` to different smoothing intensity. The argument ```unitarty_normalization``` is used to determine whether a 1/sqrt(N) normalization factor is applied in FFT. (Use ```?FAS_cal``` command in R to check out the detailed function help page). 
 
 #### ```EAS_cal()```
 This function computes effective FAS of two horizontal acceleration time series. The normalization and smoothing operations are also applicable in the same manner as ```FAS_cal()``` function. (Use ```?EAS_cal``` command in R to check out the detailed function help page). 
