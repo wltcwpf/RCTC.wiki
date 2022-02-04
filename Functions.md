@@ -10,7 +10,8 @@ This function calculates the rotated combination of the two input horizontal acc
 Example code to run the function: 
 ```r
 library(RCTC)
-RotD_cal_PSA(data1=h1$data, data2=h2$data, dt=h1$dt) # note h1 and h2 are saved examples of two-horizontal time series data, use ```?h1``` to check more info.
+# note h1 and h2 are saved examples of two-horizontal time series data, use ```?h1``` to check more info.
+RotD_cal_PSA(data1=h1$data, data2=h2$data, dt=h1$dt) 
 ```
 
 #### ```IMplot()```
