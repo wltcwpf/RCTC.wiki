@@ -16,22 +16,19 @@ If using conda, you can run the following command to install the module:
 
 Sometimes Python cannot automatically connect with R and copy all useful packages into the Python R-package folder, so the error "there is no package called 'xx'" will pop up in Python when importing some R packages. To solve the issue, users can manually copy the R packages into Python folder as follows:
 
-#### 1) 
-Check your ```rpy2``` library location (in Python): 
+1) Check your ```rpy2``` library location (in Python): 
 ```python 
 from rpy2.robjects.packages import importr
 base = importr('base')
 print(base._libPaths())
 ```
 
-#### 2) 
-Check your R library location (in R): 
+2) Check your R library location (in R): 
 ```r
 .libPaths()
 ```
 
-#### 3) 
-Find the R package from the listed paths in step 2) and copy the whole folder into the path in step 1) as it is shown in the following figure. The left side directory is the R package folder, and the right side directory is the Python R-package folder.
+3) Find the R package from the listed paths in step 2) and copy the whole folder into the path in step 1) as it is shown in the following figure. The left side directory is the R package folder, and the right side directory is the Python R-package folder.
 
 ![Copying R packages into Python R-package folder](https://github.com/wltcwpf/Images/blob/main/RCTC/pkg_transfer1.png)
 
