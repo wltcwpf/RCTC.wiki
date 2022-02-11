@@ -1,9 +1,11 @@
 If you are a Python user and want to use this R package, there are some ways to work it out. Here, I present the setup and usage steps for one method. 
 
-## Install R and this package 
+## Installation package in Python 
+
+#### Download R and this package 
 Download and install [R](https://www.r-project.org/) and/or [RStudio](https://www.rstudio.com/products/rstudio/download/) (the most widely used IDE for R). And then install this package following this [installation](https://github.com/wltcwpf/RCTC) step.
 
-## Install the ```rpy2``` module in Python
+#### Install the ```rpy2``` module in Python
 If using pip, you can run the following command to install the module:
 
 ```pip install ryp2```
@@ -12,7 +14,7 @@ If using conda, you can run the following command to install the module:
 
 ```conda install -c r rpy2```
 
-## Mannually copy the ```RCTC``` module into Python (Optional)
+#### Mannually copy the ```RCTC``` module into Python (Optional)
 
 Sometimes Python cannot automatically connect with R and copy all useful packages into the Python R-package folder, so the error "there is no package called 'xx'" will pop up in Python when importing some R packages. To solve the issue, users can manually copy the R packages into Python folder as follows:
 
