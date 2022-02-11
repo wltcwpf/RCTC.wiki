@@ -1,7 +1,7 @@
 If you are a Python user and want to use this R package, there are some ways to work it out. Here, I present the setup and usage steps for one method. 
 
 ## Install R and this package 
-Download and install [R](https://www.r-project.org/) and/or [RStudio](https://www.rstudio.com/products/rstudio/download/) (the most widely used IDE for R). And then install this package. 
+Download and install [R](https://www.r-project.org/) and/or [RStudio](https://www.rstudio.com/products/rstudio/download/) (the most widely used IDE for R). And then install this package following this [installation](https://github.com/wltcwpf/RCTC) step.
 
 ## Install the ```rpy2``` module in Python
 If using pip, you can run the following command to install the module:
