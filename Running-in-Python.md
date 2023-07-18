@@ -8,7 +8,7 @@ Download and install [R](https://www.r-project.org/) and/or [RStudio](https://ww
 #### Install the ```rpy2``` module in Python
 If using pip, you can run the following command to install the module:
 
-```pip install ryp2```
+```pip install rpy2```
 
 If using conda, you can run the following command to install the module:
 
